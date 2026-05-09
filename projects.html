@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Ethan Truong</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">Ethan Truong</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="papers.html">Papers</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page">
+    <section class="page-header">
+      <p class="eyebrow">Engineering Work</p>
+      <h1>Projects</h1>
+      <p>Add project images to <code>images/project-images/</code> and reports to <code>files/project-reports/</code>.</p>
+    </section>
+
+    <section class="project-list">
+      <article class="project-card" id="polaris">
+        <div>
+          <p class="tag">Thermal Systems · CFD · Senior Design</p>
+          <h2>POLARIS LN2 Hydraulic Heat Exchanger</h2>
+          <p>Designed and analyzed a liquid nitrogen-cooled heat exchanger for aerospace hydraulic fluid conditioning. Work includes heat-transfer modeling, CFD with phase change, material selection, safety considerations, and validation planning.</p>
+          <div class="button-row small">
+            <a class="btn secondary" href="files/project-reports/polaris-report.pdf">Project Report</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="dbf">
+        <div>
+          <p class="tag">Aircraft Design · Manufacturing · Competition</p>
+          <h2>AIAA Design-Build-Fly Aircraft</h2>
+          <p>Supported aircraft configuration development, fabrication, subsystem integration, and mission strategy for an AIAA Design-Build-Fly competition UAV.</p>
+          <div class="button-row small">
+            <a class="btn secondary" href="files/project-reports/dbf-report.pdf">Project Report</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="thrust-stand">
+        <div>
+          <p class="tag">Testing · Arduino · Python GUI</p>
+          <h2>Static Thrust Stand / Data Acquisition System</h2>
+          <p>Developed an experimental thrust measurement system using load-cell instrumentation, Arduino serial communication, calibration routines, CSV logging, and a Python-based data visualization GUI.</p>
+          <div class="button-row small">
+            <a class="btn secondary" href="files/project-reports/thrust-stand-report.pdf">Project Report</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div>
+          <p class="tag">Propulsion · Analysis · Mission Design</p>
+          <h2>In-Space Propulsion Analysis</h2>
+          <p>Analyzed liquid chemical propulsion architectures for orbital maneuvering missions, including propellant selection, mass estimation, mixture ratio, nozzle sizing, and performance evaluation.</p>
+          <div class="button-row small">
+            <a class="btn secondary" href="files/project-reports/propulsion-report.pdf">Project Report</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Ethan Truong</p>
+      <p>Aerospace Engineering Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
